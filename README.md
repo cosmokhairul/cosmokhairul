@@ -1,20 +1,51 @@
-<h1 align="center">Hi 👋, I'm Khairul Basher</h1>
-<h3 align="center">Full-Stack Developer | MERN Stack Expert | Building Scalable Web Applications | Transforming Ideas into Code</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/name-dark.svg">
+  <img src="./assets/name-light.svg" alt="Khairul Basher" width="100%">
+</picture>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=cosmokhairul&label=Profile%20views&color=0e75b6&style=flat" alt="cosmokhairul" /> </p>
+### Senior web developer at Education House Leeds
 
-- 🌱 I’m currently learning **React Native, Mongoose**
+I design and build the company's website in Next.js and React, from the first layout to the live site. I also build full-stack apps with Node.js, Express and MongoDB.
 
-- 💬 Ask me about **react, Node.js, javascript**
+[Website I build](https://ehouse.org.uk/) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/khairulbasher247/) &nbsp;|&nbsp; [khairulbasher247@gmail.com](mailto:khairulbasher247@gmail.com)
 
-- 📫 How to reach me **khairulbasher247@gmail.com**
+## Selected work
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/khairulbasher247/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/khairulbasher247/" height="30" width="40" /></a>
-</p>
+### [Education House Leeds](https://ehouse.org.uk/)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+<a href="https://ehouse.org.uk/"><img src="./assets/ehouse.jpg" alt="Education House Leeds homepage, with the company's bird logo drawn as a network of points over a dotted globe" width="100%"></a>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=cosmokhairul&show_icons=true&locale=en&layout=compact" alt="cosmokhairul" /></p>
+The main website of an education provider in Leeds, rebuilt from scratch. Students browse courses, apply online and pay by card. It has light and dark modes, structured data for search engines, and accessibility built in from the start.
+
+Next.js, React, Material UI, REST API, Stripe Checkout. The code is private because it belongs to the company.
+
+### [IlmHouse](https://github.com/cosmokhairul/ilm-house)
+
+<a href="https://github.com/cosmokhairul/ilm-house"><img src="./assets/ilmhouse.png" alt="An IlmHouse surah page showing Arabic text with Bangla pronunciation and translation" width="100%"></a>
+
+A mobile-first site for learning prayer, surahs, duas and hadith in Bangla and English. Arabic text sits alongside pronunciation and translation, and readers can switch language or theme at any time.
+
+React, Vite, Tailwind CSS, DaisyUI, i18next.
+
+### EduToys
+
+A full-stack shop with product management, user profiles and token-protected routes. See the [client](https://github.com/cosmokhairul/edu-toys) and the [server](https://github.com/cosmokhairul/edu-toys-server).
+
+React, Firebase Auth, Node.js, Express, MongoDB, JWT.
+
+## How I work with AI
+
+I write code in VS Code with Claude, and I stay responsible for what ships.
+
+- **The rules come first.** My recent projects carry a written guide covering the stack, design tokens and quality bar, so generated code follows the project. [Here is the one for IlmHouse](https://github.com/cosmokhairul/ilm-house/blob/main/CLAUDE.md) (in Bangla).
+- **One small step at a time.** Each change is small enough to read, test and commit on its own.
+- **I make the decisions.** Design, architecture and the final commit are mine.
+
+## Tools
+
+| Area | What I use |
+|:--|:--|
+| **Every day** | JavaScript, React, Next.js, Material UI, Git |
+| **Interfaces** | Tailwind CSS, DaisyUI, Figma, Photoshop |
+| **Back end** | Node.js, Express, MongoDB, Firebase |
+| **AI** | Claude in VS Code |
